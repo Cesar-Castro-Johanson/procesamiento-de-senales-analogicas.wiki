@@ -16,3 +16,4 @@ El curso aborda dos enfoques fundamentales para comprender los sistemas de proce
 ## Requisitos 
 *   Se requiere familiaridad con álgebra, trigonometría, cálculo, ecuaciones diferenciales y números complejos.
 *   Conocer principios de circuitos eléctricos.
+*   (PONER MÄS REQUISITOS)
