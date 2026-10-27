@@ -1,3 +1,7 @@
-Welcome to the procesamiento-de-senales-analogicas wiki!
-Presentación del Curso y demás cosas 
+Welcome to the procesamiento-de-senales-analogicas wiki! Presentación del Curso y demás cosas 
+
 TU DU - TU DU - TU DU
+
+#Bibliografía
+
+Oibw
