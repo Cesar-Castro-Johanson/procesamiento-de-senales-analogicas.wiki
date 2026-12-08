@@ -1,6 +1,6 @@
-# 2. Leyes de Kirchhoff (KVL y KCL)
+# Cap. 1 · 2. Leyes de Kirchhoff (KVL y KCL)
 
-← [Anterior: Voltaje, corriente y potencia](1-Voltaje-corriente-y-potencia) | [Inicio](Home) | [Siguiente: Elementos ideales →](3-Elementos-ideales-de-circuito)
+← [Anterior: Voltaje, corriente y potencia](C01-1-Voltaje-corriente-y-potencia) | [Índice del Cap. 1](C01-Indice) | [Siguiente: Elementos ideales →](C01-3-Elementos-ideales-de-circuito)
 
 Las leyes de Kirchhoff son los **axiomas** del análisis de circuitos. Expresan, en términos de voltajes y corrientes de elementos, dos principios fundamentales:
 
@@ -9,7 +9,7 @@ Las leyes de Kirchhoff son los **axiomas** del análisis de circuitos. Expresan,
 | **KVL** (ley de voltajes) | Conservación de la **energía** | Lazos (caminos cerrados) |
 | **KCL** (ley de corrientes) | Conservación de la **carga** | Nodos |
 
-Junto con las relaciones $v$–$i$ de cada elemento ([página 3](3-Elementos-ideales-de-circuito)) bastan para determinar cómo funciona cualquier circuito.
+Junto con las relaciones $v$–$i$ de cada elemento ([página 3](C01-3-Elementos-ideales-de-circuito)) bastan para determinar cómo funciona cualquier circuito.
 
 ## Ley de voltajes de Kirchhoff (KVL)
 
@@ -28,7 +28,7 @@ Junto con las relaciones $v$–$i$ de cada elemento ([página 3](3-Elementos-ide
 
 El resultado **no depende del sentido de recorrido**: al invertirlo obtienes la misma ecuación reescrita.
 
-![Circuito de un lazo con una fuente y dos resistores](images/fig07_kvl_lazo.svg)
+![Circuito de un lazo con una fuente y dos resistores](Capitulo-01/images/fig07_kvl_lazo.svg)
 
 > **Ejemplo 1 (circuito de un solo lazo).** Una fuente de 10 V alimenta en serie un resistor de 2 Ω y otro de 3 Ω. Calcula la corriente y los voltajes.
 >
@@ -57,7 +57,7 @@ El resultado **no depende del sentido de recorrido**: al invertirlo obtienes la 
 
 Solo hay que fijarse en el **sentido de las flechas** de las corrientes de elemento en ese nodo. (Si una corriente resulta negativa, simplemente fluye al revés de lo dibujado.)
 
-![Nodo con cuatro corrientes](images/fig08_kcl_nodo.svg)
+![Nodo con cuatro corrientes](Capitulo-01/images/fig08_kcl_nodo.svg)
 
 > **Ejemplo 2 (un nodo).** En la figura entran $i_1 = 5\,\text{A}$ e $i_2 = 2\,\text{A}$, y salen $i_3$ e $i_4 = 1\,\text{A}$. Calcula $i_3$.
 >
@@ -65,7 +65,7 @@ Solo hay que fijarse en el **sentido de las flechas** de las corrientes de eleme
 
 Cuando solo **dos elementos** comparten un nodo, KCL dice que tienen la misma corriente: es la propiedad de los elementos **en serie**.
 
-![Fuente de 12 V alimentando dos resistores en paralelo](images/fig09_paralelo_fuente.svg)
+![Fuente de 12 V alimentando dos resistores en paralelo](Capitulo-01/images/fig09_paralelo_fuente.svg)
 
 > **Ejemplo 3 (resistores en paralelo).** Una fuente de 12 V alimenta un resistor de 6 Ω y otro de 3 Ω conectados en paralelo. Calcula las corrientes.
 >
@@ -88,4 +88,4 @@ Cuando solo **dos elementos** comparten un nodo, KCL dice que tienen la misma co
 
 ---
 
-← [Anterior: Voltaje, corriente y potencia](1-Voltaje-corriente-y-potencia) | [Inicio](Home) | [Siguiente: Elementos ideales →](3-Elementos-ideales-de-circuito)
+← [Anterior: Voltaje, corriente y potencia](C01-1-Voltaje-corriente-y-potencia) | [Índice del Cap. 1](C01-Indice) | [Siguiente: Elementos ideales →](C01-3-Elementos-ideales-de-circuito)

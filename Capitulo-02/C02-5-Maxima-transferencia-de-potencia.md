@@ -1,10 +1,10 @@
 # Cap. 2 · 5. Potencia disponible y máxima transferencia de potencia
 
-← [Anterior: Superposición, Thevenin y Norton](C2-4-Superposicion-Thevenin-y-Norton) | [Inicio](Home) | [Siguiente: Formulario y autoevaluación →](C2-6-Formulario-y-autoevaluacion)
+← [Anterior: Superposición, Thevenin y Norton](C02-4-Superposicion-Thevenin-y-Norton) | [Índice del Cap. 2](C02-Indice) | [Siguiente: Formulario y autoevaluación →](C02-6-Formulario-y-autoevaluacion)
 
-¿Cuánta potencia puede entregar una red a una carga externa $R_L$? Para responder, se reemplaza la red por su [equivalente de Thevenin](C2-4-Superposicion-Thevenin-y-Norton):
+¿Cuánta potencia puede entregar una red a una carga externa $R_L$? Para responder, se reemplaza la red por su [equivalente de Thevenin](C02-4-Superposicion-Thevenin-y-Norton):
 
-![Equivalente de Thevenin con una carga](images/fig32_thevenin_carga.svg)
+![Equivalente de Thevenin con una carga](Capitulo-02/images/fig13_thevenin_carga.svg)
 
 Por divisor de voltaje y $p = v^2/R$:
 
@@ -14,7 +14,7 @@ $$v_L = v_T\,\frac{R_L}{R_T + R_L}, \qquad p_L = \frac{v_L^2}{R_L} = \frac{R_L}{
 - Si $R_L \to \infty$ (abierto), $i_L = 0$ y $p_L = 0$.
 - Entre ambos extremos hay un **máximo**.
 
-![Curva de potencia en la carga frente a R_L](images/fig31_maxima_potencia.svg)
+![Curva de potencia en la carga frente a R_L](Capitulo-02/images/fig12_maxima_potencia.svg)
 
 ## Teorema de máxima transferencia de potencia
 
@@ -28,7 +28,7 @@ $$p_a = \frac{v_T^2}{4R_T} = \frac{i_N^2\,R_T}{4}$$
 
 Para conocer la potencia disponible de cualquier red basta con su equivalente de Thevenin o de Norton.
 
-> **Ejemplo 1.** La red del [Ejemplo 3 de Thevenin](C2-4-Superposicion-Thevenin-y-Norton) tiene $v_T = 4\,\text{V}$ y $R_T = 4\,\Omega$.
+> **Ejemplo 1.** La red del [Ejemplo 3 de Thevenin](C02-4-Superposicion-Thevenin-y-Norton) tiene $v_T = 4\,\text{V}$ y $R_T = 4\,\Omega$.
 >
 > - Carga para máxima potencia: $R_L = R_T = 4\,\Omega$.
 > - Potencia disponible: $p_a = \dfrac{4^2}{4 \times 4} = 1\,\text{W}$.
@@ -42,4 +42,4 @@ Para conocer la potencia disponible de cualquier red basta con su equivalente de
 
 ---
 
-← [Anterior: Superposición, Thevenin y Norton](C2-4-Superposicion-Thevenin-y-Norton) | [Inicio](Home) | [Siguiente: Formulario y autoevaluación →](C2-6-Formulario-y-autoevaluacion)
+← [Anterior: Superposición, Thevenin y Norton](C02-4-Superposicion-Thevenin-y-Norton) | [Índice del Cap. 2](C02-Indice) | [Siguiente: Formulario y autoevaluación →](C02-6-Formulario-y-autoevaluacion)

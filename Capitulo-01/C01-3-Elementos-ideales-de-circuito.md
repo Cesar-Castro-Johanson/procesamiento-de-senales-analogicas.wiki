@@ -1,6 +1,6 @@
-# 3. Elementos ideales de circuito
+# Cap. 1 · 3. Elementos ideales de circuito
 
-← [Anterior: Leyes de Kirchhoff](2-Leyes-de-Kirchhoff) | [Inicio](Home) | [Siguiente: Números complejos →](4-Numeros-complejos)
+← [Anterior: Leyes de Kirchhoff](C01-2-Leyes-de-Kirchhoff) | [Índice del Cap. 1](C01-Indice) | [Siguiente: Números complejos →](C01-4-Numeros-complejos)
 
 Los circuitos reales se modelan con pocos **elementos ideales de dos terminales**, cada uno con una relación $v$–$i$ propia:
 
@@ -15,7 +15,7 @@ Los circuitos reales se modelan con pocos **elementos ideales de dos terminales*
 
 ## Resistor ideal
 
-![Resistor ideal, cortocircuito y circuito abierto](images/fig10_resistor.svg)
+![Resistor ideal, cortocircuito y circuito abierto](Capitulo-01/images/fig10_resistor.svg)
 
 **Ley de Ohm:**
 
@@ -44,7 +44,7 @@ En ambos casos la potencia absorbida es cero.
 
 ## Fuentes independientes
 
-![Símbolos de fuentes ideales](images/fig11_fuentes.svg)
+![Símbolos de fuentes ideales](Capitulo-01/images/fig11_fuentes.svg)
 
 - **Fuente de voltaje independiente**: mantiene una diferencia de potencial $v_s$ entre sus terminales, **sin importar la corriente**. La corriente la determina el resto del circuito.
 - **Fuente de corriente independiente**: mantiene una corriente $i_s$, **sin importar el voltaje** entre sus terminales. El voltaje lo determina el resto del circuito.
@@ -60,7 +60,7 @@ Algunas conexiones **violan KVL o KCL** y no tienen solución:
 
 > **Ejemplo 2 (fuentes de corriente y KCL).** En el circuito, una fuente de 5 A entrega corriente hacia arriba al nodo superior, y una fuente de 1 A extrae corriente hacia abajo. Calcula $v$.
 >
-> ![Circuito con dos fuentes de corriente y dos resistores](images/fig12_fuentes_corriente.svg)
+> ![Circuito con dos fuentes de corriente y dos resistores](Capitulo-01/images/fig12_fuentes_corriente.svg)
 >
 > El tramo superior es un único nodo (un corto), y el inferior otro. Los dos resistores y las dos fuentes están **en paralelo**, así que comparten el mismo voltaje $v$ (caída de arriba hacia abajo). Corrientes de los resistores: $v/2$ y $v/3$.
 >
@@ -83,7 +83,7 @@ Tienen la misma característica que las independientes, pero su valor **depende 
 | Corriente controlada por voltaje | $i_s = C\,v_x$ | $C$ (en siemens, S = Ω⁻¹) |
 | Corriente controlada por corriente | $i_s = D\,i_y$ | $D$ (sin unidades) |
 
-![Circuito con una fuente de voltaje dependiente](images/fig13_dependiente.svg)
+![Circuito con una fuente de voltaje dependiente](Capitulo-01/images/fig13_dependiente.svg)
 
 > **Ejemplo 3 (fuente de voltaje controlada por corriente).** Una fuente de 12 V alimenta un resistor de 2 Ω (corriente $i_x$) en serie con una fuente dependiente $v_s = 3\,i_x$ (con el + arriba). Calcula $i_x$ y las potencias.
 >
@@ -102,7 +102,7 @@ Tienen la misma característica que las independientes, pero su valor **depende 
 
 ## Capacitor e inductor
 
-![Símbolos del capacitor y del inductor](images/fig14_capacitor_inductor.svg)
+![Símbolos del capacitor y del inductor](Capitulo-01/images/fig14_capacitor_inductor.svg)
 
 $$i = C\,\frac{dv}{dt} \;\;(\text{capacitor}), \qquad v = L\,\frac{di}{dt} \;\;(\text{inductor})$$
 
@@ -128,7 +128,7 @@ Cuando $p > 0$ el elemento **toma** energía del circuito; cuando $p < 0$ la **d
 > - Un capacitor de $C = 2\,\mu\text{F}$ ve crecer su voltaje linealmente de 0 a 5 V en 1 ms. Su corriente es $i = C\,\dfrac{\Delta v}{\Delta t} = 2\times10^{-6} \times \dfrac{5}{10^{-3}} = 10\,\text{mA}$, y a los 5 V almacena $\tfrac12 C v^2 = \tfrac12 (2\times10^{-6})(25) = 25\,\mu\text{J}$.
 > - Un inductor de $L = 10\,\text{mH}$ ve crecer su corriente linealmente de 0 a 2 A en 4 ms. Su voltaje es $v = L\,\dfrac{\Delta i}{\Delta t} = 10\times10^{-3} \times \dfrac{2}{4\times10^{-3}} = 5\,\text{V}$, y a los 2 A almacena $\tfrac12 L i^2 = \tfrac12 (10\times10^{-3})(4) = 20\,\text{mJ}$.
 
-![Circuito DC con inductor y capacitor](images/fig15_dc_L_C.svg)
+![Circuito DC con inductor y capacitor](Capitulo-01/images/fig15_dc_L_C.svg)
 
 > **Ejemplo 5 (circuito DC con L y C).** La fuente es de 12 V constante. Calcula la corriente de la fuente y el voltaje del capacitor.
 >
@@ -140,4 +140,4 @@ Cuando $p > 0$ el elemento **toma** energía del circuito; cuando $p < 0$ la **d
 
 ---
 
-← [Anterior: Leyes de Kirchhoff](2-Leyes-de-Kirchhoff) | [Inicio](Home) | [Siguiente: Números complejos →](4-Numeros-complejos)
+← [Anterior: Leyes de Kirchhoff](C01-2-Leyes-de-Kirchhoff) | [Índice del Cap. 1](C01-Indice) | [Siguiente: Números complejos →](C01-4-Numeros-complejos)

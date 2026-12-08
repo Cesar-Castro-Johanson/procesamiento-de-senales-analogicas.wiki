@@ -1,6 +1,6 @@
 # Cap. 2 · 3. Método de corrientes de lazo (mallas)
 
-← [Anterior: Método de nodos](C2-2-Metodo-de-nodos) | [Inicio](Home) | [Siguiente: Superposición, Thevenin y Norton →](C2-4-Superposicion-Thevenin-y-Norton)
+← [Anterior: Método de nodos](C02-2-Metodo-de-nodos) | [Índice del Cap. 2](C02-Indice) | [Siguiente: Superposición, Thevenin y Norton →](C02-4-Superposicion-Thevenin-y-Norton)
 
 El **método de corrientes de lazo** (o de mallas) aplica la **KVL** de forma sistemática. Las incógnitas son **corrientes de lazo** que circulan por cada lazo elemental. En circuitos **planares** (que se pueden dibujar sin cruces) con muchas fuentes de voltaje, suele ser más rápido que el método de nodos.
 
@@ -18,7 +18,7 @@ El **método de corrientes de lazo** (o de mallas) aplica la **KVL** de forma si
 2. En cada malla con corriente desconocida, escribe la **KVL** expresando cada voltaje con las corrientes de lazo.
 3. Resuelve el sistema.
 
-![Ejemplo del método de mallas](images/fig26_mallas.svg)
+![Ejemplo del método de mallas](Capitulo-02/images/fig07_mallas.svg)
 
 > **Ejemplo 1 (dos mallas).** Calcula $i_1$, $i_2$ y la corriente del resistor de 3 Ω.
 >
@@ -58,4 +58,4 @@ Una regla rápida: cuenta las ecuaciones que necesita cada método (nodos descon
 
 ---
 
-← [Anterior: Método de nodos](C2-2-Metodo-de-nodos) | [Inicio](Home) | [Siguiente: Superposición, Thevenin y Norton →](C2-4-Superposicion-Thevenin-y-Norton)
+← [Anterior: Método de nodos](C02-2-Metodo-de-nodos) | [Índice del Cap. 2](C02-Indice) | [Siguiente: Superposición, Thevenin y Norton →](C02-4-Superposicion-Thevenin-y-Norton)

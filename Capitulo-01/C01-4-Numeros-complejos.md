@@ -1,6 +1,6 @@
-# 4. Números complejos
+# Cap. 1 · 4. Números complejos
 
-← [Anterior: Elementos ideales](3-Elementos-ideales-de-circuito) | [Inicio](Home) | [Siguiente: Formulario y glosario →](5-Formulario-y-glosario)
+← [Anterior: Elementos ideales](C01-3-Elementos-ideales-de-circuito) | [Índice del Cap. 1](C01-Indice) | [Siguiente: Formulario y glosario →](C01-5-Formulario-y-glosario)
 
 El análisis de circuitos resistivos en DC usa solo números reales. En cambio, calcular la respuesta de circuitos con capacitores e inductores a señales variables en el tiempo (AC) exige resolver ecuaciones diferenciales, y los **números complejos** las simplifican enormemente. Los usaremos desde el Capítulo 3, y son la base de Fourier y Laplace más adelante. Conviene dominarlos **antes** de seguir.
 
@@ -18,7 +18,7 @@ El análisis de circuitos resistivos en DC usa solo números reales. En cambio, 
 
 Aquí $a$ es la **parte real**, $b$ la **parte imaginaria**, $r$ el **módulo** (magnitud) y $\theta$ el **ángulo** (argumento).
 
-![Forma rectangular y polar de un número complejo](images/fig16_forma_rectangular_polar.svg)
+![Forma rectangular y polar de un número complejo](Capitulo-01/images/fig16_forma_rectangular_polar.svg)
 
 ### Conversiones
 
@@ -59,7 +59,7 @@ $$r_1 e^{j\theta_1}\cdot r_2 e^{j\theta_2} = r_1 r_2\, e^{j(\theta_1+\theta_2)},
 
 $$e^{j\theta} = \cos\theta + j\sin\theta$$
 
-![Fórmula de Euler en el círculo unitario](images/fig17_euler.svg)
+![Fórmula de Euler en el círculo unitario](Capitulo-01/images/fig17_euler.svg)
 
 $e^{j\theta}$ es un número complejo de **módulo 1** que se ubica sobre el círculo unitario a un ángulo $\theta$ del eje real. Valores que conviene recordar:
 
@@ -81,7 +81,7 @@ $$\cos(\omega t) = \operatorname{Re}\{e^{j\omega t}\}$$
 
 El número $e^{j\omega t}$ **gira** en el plano complejo con velocidad angular $\omega$ (rad/s) mientras $t$ aumenta; su parte real es precisamente el coseno. Esta es la idea que usaremos para resolver circuitos AC.
 
-![Rotación de e^{j pi t/3} y espiral amortiguada](images/fig18_rotacion_espiral.svg)
+![Rotación de e^{j pi t/3} y espiral amortiguada](Capitulo-01/images/fig18_rotacion_espiral.svg)
 
 - Izquierda: $f(t) = e^{j\pi t/3}$ avanza $60^\circ$ cada segundo y completa una vuelta en $t = 6$ s. Su módulo es siempre 1.
 - Derecha: $g(t) = e^{(-0{,}1 + j\pi/3)t}$ también gira $60^\circ$ por segundo, pero su módulo decrece como $e^{-0{,}1t}$, por lo que describe una **espiral hacia el origen**. Una parte real negativa en el exponente significa **decaimiento**.
@@ -102,7 +102,7 @@ Para números complejos $C$, $C_1$ y $C_2$:
 - $\left|\dfrac{1}{C}\right| = \dfrac{1}{|C|}$ y $\left|\dfrac{C_1}{C_2}\right| = \dfrac{|C_1|}{|C_2|}$
 - **Desigualdad triangular:** $|C_1 + C_2| \le |C_1| + |C_2|$
 
-![Desigualdad triangular en el plano complejo](images/fig19_desigualdad_triangular.svg)
+![Desigualdad triangular en el plano complejo](Capitulo-01/images/fig19_desigualdad_triangular.svg)
 
 *Al sumar vectores punta con cola, el vector suma es un lado del triángulo y no puede ser más largo que la suma de los otros dos.*
 
@@ -110,4 +110,4 @@ Para números complejos $C$, $C_1$ y $C_2$:
 
 ---
 
-← [Anterior: Elementos ideales](3-Elementos-ideales-de-circuito) | [Inicio](Home) | [Siguiente: Formulario y glosario →](5-Formulario-y-glosario)
+← [Anterior: Elementos ideales](C01-3-Elementos-ideales-de-circuito) | [Índice del Cap. 1](C01-Indice) | [Siguiente: Formulario y glosario →](C01-5-Formulario-y-glosario)

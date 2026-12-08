@@ -1,6 +1,6 @@
-# 6. Autoevaluación
+# Cap. 1 · 6. Autoevaluación
 
-← [Anterior: Formulario y glosario](5-Formulario-y-glosario) | [Inicio](Home)
+← [Anterior: Formulario y glosario](C01-5-Formulario-y-glosario) | [Índice del Cap. 1](C01-Indice)
 
 Intenta resolver cada pregunta **antes** de abrir la respuesta. Haz clic en el triángulo para ver la solución.
 
@@ -142,4 +142,4 @@ El primero **gira** sobre el círculo unitario con velocidad angular $\omega$. E
 
 ---
 
-← [Anterior: Formulario y glosario](5-Formulario-y-glosario) | [Inicio](Home) | [Siguiente: Capítulo 2 →](C2-1-Combinaciones-de-resistores-y-fuentes)
+← [Anterior: Formulario y glosario](C01-5-Formulario-y-glosario) | [Índice del Cap. 1](C01-Indice) | [Siguiente: Capítulo 2 →](C02-1-Combinaciones-de-resistores-y-fuentes)

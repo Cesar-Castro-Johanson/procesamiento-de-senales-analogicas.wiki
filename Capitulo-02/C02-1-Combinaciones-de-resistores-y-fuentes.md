@@ -1,6 +1,6 @@
 # Cap. 2 · 1. Combinaciones de resistores y transformación de fuentes
 
-← [Inicio](Home) | [Siguiente: Método de nodos →](C2-2-Metodo-de-nodos)
+← [Índice del Cap. 2](C02-Indice) | [Siguiente: Método de nodos →](C02-2-Metodo-de-nodos)
 
 Este capítulo trata el **análisis de circuitos resistivos lineales**: circuitos formados por resistores y fuentes (independientes y dependientes). Las técnicas que aquí se repasan se aplicarán después a circuitos con amplificadores operacionales, capacitores e inductores, y a circuitos con fuentes sinusoidales.
 
@@ -24,7 +24,7 @@ $$R_p = \frac{R_1 R_2}{R_1 + R_2}$$
 
 > **Atajos útiles.** Dos resistores iguales en paralelo dan la mitad: $R \parallel R = R/2$. La resistencia en paralelo siempre es **menor** que la menor de las resistencias.
 
-![Reducción serie-paralelo](images/fig20_serie_paralelo_reduccion.svg)
+![Reducción serie-paralelo](Capitulo-02/images/fig01_serie_paralelo_reduccion.svg)
 
 > **Ejemplo 1 (reducción serie-paralelo).** Calcula la corriente $i$ de la fuente y las corrientes en cada rama.
 >
@@ -35,7 +35,7 @@ $$R_p = \frac{R_1 R_2}{R_1 + R_2}$$
 
 ## Divisor de voltaje y divisor de corriente
 
-![Divisor de voltaje y divisor de corriente](images/fig21_divisores.svg)
+![Divisor de voltaje y divisor de corriente](Capitulo-02/images/fig02_divisores.svg)
 
 **Divisor de voltaje** (resistores en serie con un voltaje total $v_s$):
 
@@ -60,7 +60,7 @@ Una **fuente de voltaje $v_s$ en serie con un resistor $R_s$** es equivalente a 
 
 $$v_s = R_s\, i_s \qquad \Longleftrightarrow \qquad i_s = \frac{v_s}{R_s}$$
 
-![Equivalencia de transformación de fuentes](images/fig22_transformacion_fuentes.svg)
+![Equivalencia de transformación de fuentes](Capitulo-02/images/fig03_transformacion_fuentes.svg)
 
 "Equivalente" significa que, conectadas a **cualquier** circuito externo entre los terminales $a$ y $b$, ambas producen el mismo voltaje y la misma corriente en ese circuito. Se demuestra porque ambas cumplen la misma relación en sus terminales:
 
@@ -71,7 +71,7 @@ $$v = v_s - R_s\, i \quad (\text{serie}) \qquad\qquad v = R_s\, i_s - R_s\, i \q
 - La flecha de la fuente de corriente debe apuntar hacia el terminal donde estaba el **+** de la fuente de voltaje.
 - La equivalencia vale **hacia afuera** (en $a$-$b$), no dentro del bloque: la potencia en $R_s$ no es la misma en las dos versiones.
 
-![Ejemplo de transformación de fuentes](images/fig23_ejemplo_transformacion.svg)
+![Ejemplo de transformación de fuentes](Capitulo-02/images/fig04_ejemplo_transformacion.svg)
 
 > **Ejemplo 3 (transformación de fuentes).** Calcula el voltaje $v$ en el circuito (a).
 >
@@ -81,8 +81,8 @@ $$v = v_s - R_s\, i \quad (\text{serie}) \qquad\qquad v = R_s\, i_s - R_s\, i \q
 >
 > **Comprobación** en el circuito original (KCL en el nodo superior): corriente que llega por el resistor de 3 Ω, $(12 - 12)/3 = 0$; más 2 A de la fuente; igual a la que baja por 6 Ω, $12/6 = 2\,\text{A}$ ✔.
 
-Estas técnicas son prácticas en circuitos pequeños. Para circuitos grandes se necesitan métodos **sistemáticos**: el [método de nodos](C2-2-Metodo-de-nodos) y el [método de mallas](C2-3-Metodo-de-mallas).
+Estas técnicas son prácticas en circuitos pequeños. Para circuitos grandes se necesitan métodos **sistemáticos**: el [método de nodos](C02-2-Metodo-de-nodos) y el [método de mallas](C02-3-Metodo-de-mallas).
 
 ---
 
-← [Inicio](Home) | [Siguiente: Método de nodos →](C2-2-Metodo-de-nodos)
+← [Índice del Cap. 2](C02-Indice) | [Siguiente: Método de nodos →](C02-2-Metodo-de-nodos)

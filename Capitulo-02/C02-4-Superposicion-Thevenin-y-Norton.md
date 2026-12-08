@@ -1,6 +1,6 @@
 # Cap. 2 · 4. Linealidad, superposición, Thevenin y Norton
 
-← [Anterior: Método de mallas](C2-3-Metodo-de-mallas) | [Inicio](Home) | [Siguiente: Máxima transferencia de potencia →](C2-5-Maxima-transferencia-de-potencia)
+← [Anterior: Método de mallas](C02-3-Metodo-de-mallas) | [Índice del Cap. 2](C02-Indice) | [Siguiente: Máxima transferencia de potencia →](C02-5-Maxima-transferencia-de-potencia)
 
 ## Linealidad
 
@@ -39,9 +39,9 @@ Para calcular una respuesta con superposición:
 
 > **Las fuentes dependientes nunca se suprimen**: se dejan en el circuito en todos los pasos.
 
-![Superposición en el ejemplo del método de nodos](images/fig27_superposicion.svg)
+![Superposición en el ejemplo del método de nodos](Capitulo-02/images/fig08_superposicion.svg)
 
-> **Ejemplo 2.** Calcula $v_2$ en el circuito del [ejemplo de nodos](C2-2-Metodo-de-nodos) usando superposición.
+> **Ejemplo 2.** Calcula $v_2$ en el circuito del [ejemplo de nodos](C02-2-Metodo-de-nodos) usando superposición.
 >
 > **(a) Solo la fuente de 3 A** (la de 12 V pasa a ser un corto). Con nodos:
 >
@@ -65,7 +65,7 @@ $$v = v_T - R_T\, i$$
 
 donde $i$ es la corriente que sale por el terminal $a$ hacia el circuito externo. Por eso se puede modelar con un circuito muy simple:
 
-![Equivalentes de Thevenin y Norton](images/fig28_thevenin_norton.svg)
+![Equivalentes de Thevenin y Norton](Capitulo-02/images/fig09_thevenin_norton.svg)
 
 - **Equivalente de Thevenin:** fuente de voltaje $v_T$ en serie con $R_T$.
 - **Equivalente de Norton:** fuente de corriente $i_N$ en paralelo con $R_T$ (es la transformación de fuentes del anterior).
@@ -88,7 +88,7 @@ El equivalente es un **modelo matemático** del comportamiento en los terminales
 2. Si **no hay fuentes dependientes**, $R_T$ es la resistencia equivalente vista desde $a$-$b$ (con combinaciones serie-paralelo).
 3. Si **hay fuentes dependientes**, usa el **método de la señal de prueba**: conecta una fuente de prueba entre $a$ y $b$ (por ejemplo 1 A) y calcula $R_T = v / i_{\text{prueba}}$.
 
-![Red para calcular su equivalente de Thevenin](images/fig29_ejemplo_thevenin.svg)
+![Red para calcular su equivalente de Thevenin](Capitulo-02/images/fig10_ejemplo_thevenin.svg)
 
 > **Ejemplo 3 (equivalentes de Thevenin y Norton).** Calcula el equivalente entre $a$ y $b$.
 >
@@ -100,7 +100,7 @@ El equivalente es un **modelo matemático** del comportamiento en los terminales
 >
 > **Resultado:** Thevenin = 4 V en serie con 4 Ω; Norton = 1 A en paralelo con 4 Ω.
 
-![Red con fuente dependiente y fuente de prueba](images/fig30_dependiente_thevenin.svg)
+![Red con fuente dependiente y fuente de prueba](Capitulo-02/images/fig11_dependiente_thevenin.svg)
 
 > **Ejemplo 4 (fuente dependiente, señal de prueba).** La red entre $a$ y $b$ está formada por un resistor de 4 Ω y una fuente de corriente dependiente que inyecta $v/8$ hacia el nodo superior, donde $v$ es el voltaje entre $a$ y $b$. La fuente de 1 A es la **fuente de prueba** que conectamos nosotros. Calcula su equivalente.
 >
@@ -113,4 +113,4 @@ El equivalente es un **modelo matemático** del comportamiento en los terminales
 
 ---
 
-← [Anterior: Método de mallas](C2-3-Metodo-de-mallas) | [Inicio](Home) | [Siguiente: Máxima transferencia de potencia →](C2-5-Maxima-transferencia-de-potencia)
+← [Anterior: Método de mallas](C02-3-Metodo-de-mallas) | [Índice del Cap. 2](C02-Indice) | [Siguiente: Máxima transferencia de potencia →](C02-5-Maxima-transferencia-de-potencia)

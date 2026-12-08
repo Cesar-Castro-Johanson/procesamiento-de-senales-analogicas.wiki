@@ -1,6 +1,6 @@
-# 5. Formulario y glosario
+# Cap. 1 · 5. Formulario y glosario
 
-← [Anterior: Números complejos](4-Numeros-complejos) | [Inicio](Home) | [Siguiente: Autoevaluación →](6-Autoevaluacion)
+← [Anterior: Números complejos](C01-4-Numeros-complejos) | [Índice del Cap. 1](C01-Indice) | [Siguiente: Autoevaluación →](C01-6-Autoevaluacion)
 
 ## Formulario del capítulo
 
@@ -82,4 +82,4 @@ En DC: capacitor = abierto, inductor = corto.
 
 ---
 
-← [Anterior: Números complejos](4-Numeros-complejos) | [Inicio](Home) | [Siguiente: Autoevaluación →](6-Autoevaluacion)
+← [Anterior: Números complejos](C01-4-Numeros-complejos) | [Índice del Cap. 1](C01-Indice) | [Siguiente: Autoevaluación →](C01-6-Autoevaluacion)

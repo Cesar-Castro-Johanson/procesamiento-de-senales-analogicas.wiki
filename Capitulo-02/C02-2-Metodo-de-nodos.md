@@ -1,6 +1,6 @@
 # Cap. 2 · 2. Método de voltajes de nodo
 
-← [Anterior: Combinaciones y transformaciones](C2-1-Combinaciones-de-resistores-y-fuentes) | [Inicio](Home) | [Siguiente: Método de mallas →](C2-3-Metodo-de-mallas)
+← [Anterior: Combinaciones y transformaciones](C02-1-Combinaciones-de-resistores-y-fuentes) | [Índice del Cap. 2](C02-Indice) | [Siguiente: Método de mallas →](C02-3-Metodo-de-mallas)
 
 El **método de nodos** aplica la **KCL** de forma sistemática usando como incógnitas los **voltajes de nodo**. Sirve para cualquier circuito resistivo, por complicado que sea; por eso es la base de simuladores como **SPICE**.
 
@@ -18,7 +18,7 @@ Con los voltajes de nodo conocidos, cualquier voltaje o corriente de elemento se
 
 > **Truco práctico.** Escribe cada ecuación como "suma de corrientes que **salen** del nodo = suma de corrientes de fuente que **entran**". Así no te confundes con los signos.
 
-![Ejemplo del método de nodos](images/fig24_nodos.svg)
+![Ejemplo del método de nodos](Capitulo-02/images/fig05_nodos.svg)
 
 > **Ejemplo 1 (dos nodos desconocidos).** Calcula $v_1$ y $v_2$.
 >
@@ -51,7 +51,7 @@ Cuando una **fuente de voltaje conecta dos nodos que no son la referencia**, no 
 1. Se usa la fuente para relacionar los dos voltajes: por ejemplo $v_2 = v_1 + 6$.
 2. Se encierra la fuente y sus dos nodos en un **supernodo** y se escribe **una sola KCL** para toda esa región: la suma de corrientes que salen de la región es cero (o igual a las que entran).
 
-![Supernodo](images/fig25_supernodo.svg)
+![Supernodo](Capitulo-02/images/fig06_supernodo.svg)
 
 > **Ejemplo 2 (supernodo).** Calcula $v_1$ y $v_2$.
 >
@@ -74,4 +74,4 @@ Cuando una **fuente de voltaje conecta dos nodos que no son la referencia**, no 
 
 ---
 
-← [Anterior: Combinaciones y transformaciones](C2-1-Combinaciones-de-resistores-y-fuentes) | [Inicio](Home) | [Siguiente: Método de mallas →](C2-3-Metodo-de-mallas)
+← [Anterior: Combinaciones y transformaciones](C02-1-Combinaciones-de-resistores-y-fuentes) | [Índice del Cap. 2](C02-Indice) | [Siguiente: Método de mallas →](C02-3-Metodo-de-mallas)

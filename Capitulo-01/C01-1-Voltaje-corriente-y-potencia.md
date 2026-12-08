@@ -1,10 +1,10 @@
-# 1. Voltaje, corriente y potencia
+# Cap. 1 · 1. Voltaje, corriente y potencia
 
-← [Inicio](Home) | [Siguiente: Leyes de Kirchhoff →](2-Leyes-de-Kirchhoff)
+← [Índice del Cap. 1](C01-Indice) | [Siguiente: Leyes de Kirchhoff →](C01-2-Leyes-de-Kirchhoff)
 
 Los modelos de circuitos se construyen con **elementos de dos terminales**. Cada elemento representa un posible camino para el flujo de carga eléctrica y se describe con tres variables: **voltaje**, **corriente** y **potencia**.
 
-![Convención de signos de un elemento de dos terminales](images/fig01_convencion.svg)
+![Convención de signos de un elemento de dos terminales](Capitulo-01/images/fig01_convencion.svg)
 
 *Un elemento con su polaridad (+ / −) y el sentido de referencia de la corriente.*
 
@@ -27,7 +27,7 @@ Los signos + y − **no** indican si el voltaje es positivo o negativo: solo fij
 - $v > 0$: el terminal + está a mayor potencial que el terminal −.
 - $v < 0$: el terminal + está a menor potencial que el terminal −.
 
-![Dos polaridades para la misma situación física](images/fig02_polaridad.svg)
+![Dos polaridades para la misma situación física](Capitulo-01/images/fig02_polaridad.svg)
 
 *Invertir la polaridad cambia el signo del número, pero describe exactamente lo mismo.*
 
@@ -50,7 +50,7 @@ El voltaje de un elemento es la diferencia de potencial entre sus terminales:
 
 $$v_{\text{elemento}} = v_{(+)} - v_{(-)}$$
 
-![Nodos y voltajes de nodo](images/fig03_nodos.svg)
+![Nodos y voltajes de nodo](Capitulo-01/images/fig03_nodos.svg)
 
 > **Ejemplo 2.** En la figura, los voltajes de nodo son $v_1 = 5\,\text{V}$, $v_2 = 2\,\text{V}$, $v_3 = -1\,\text{V}$. Supón que los elementos A y B tienen el + a la izquierda y los elementos C, D y E tienen el + arriba. Calcula los voltajes de los elementos.
 >
@@ -73,7 +73,7 @@ La corriente es **flujo neto**: si cruzaran el elemento cantidades iguales de ca
 
 ### Elementos en serie y en paralelo
 
-![Elementos en serie y en paralelo](images/fig04_serie_paralelo.svg)
+![Elementos en serie y en paralelo](Capitulo-01/images/fig04_serie_paralelo.svg)
 
 - **En serie**: comparten un único camino de corriente → tienen **la misma corriente** (con flechas en el mismo sentido).
 - **En paralelo**: están conectados entre el mismo par de nodos → tienen **el mismo voltaje** (con polaridades coincidentes).
@@ -86,7 +86,7 @@ $$p = v\,i$$
 
 donde $v$ es la **caída** de voltaje en el sentido de la corriente $i$ (es decir, la corriente **entra por el terminal +**).
 
-![Elementos que absorben y que entregan potencia](images/fig05_absorbe_entrega.svg)
+![Elementos que absorben y que entregan potencia](Capitulo-01/images/fig05_absorbe_entrega.svg)
 
 | Resultado | Significado |
 |---|---|
@@ -106,9 +106,9 @@ $$\sum p_{\text{absorbidas}} = 0$$
 
 (sumando **todos** los elementos del circuito, con su signo).
 
-![Fuente de 12 V con un resistor de 4 ohmios](images/fig06_fuente_resistor.svg)
+![Fuente de 12 V con un resistor de 4 ohmios](Capitulo-01/images/fig06_fuente_resistor.svg)
 
-> **Ejemplo 4.** Una fuente de 12 V alimenta un resistor de 4 Ω. La corriente (en sentido horario) es $i = 12/4 = 3\,\text{A}$ (el cálculo se justifica con la ley de Ohm y KVL; ver [página 2](2-Leyes-de-Kirchhoff) y [página 3](3-Elementos-ideales-de-circuito)).
+> **Ejemplo 4.** Una fuente de 12 V alimenta un resistor de 4 Ω. La corriente (en sentido horario) es $i = 12/4 = 3\,\text{A}$ (el cálculo se justifica con la ley de Ohm y KVL; ver [página 2](C01-2-Leyes-de-Kirchhoff) y [página 3](C01-3-Elementos-ideales-de-circuito)).
 >
 > - **Resistor**: la corriente entra por el terminal + (arriba) → $p_R = v\,i = 12 \times 3 = +36\,\text{W}$ (absorbe).
 > - **Fuente**: la corriente entra por el terminal − (abajo) y sale por el +, por eso $p_V = -v\,i = -12 \times 3 = -36\,\text{W}$ (entrega).
@@ -116,4 +116,4 @@ $$\sum p_{\text{absorbidas}} = 0$$
 
 ---
 
-← [Inicio](Home) | [Siguiente: Leyes de Kirchhoff →](2-Leyes-de-Kirchhoff)
+← [Índice del Cap. 1](C01-Indice) | [Siguiente: Leyes de Kirchhoff →](C01-2-Leyes-de-Kirchhoff)
