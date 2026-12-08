@@ -10,8 +10,7 @@
 - [2. Leyes de Kirchhoff](C01-2-Leyes-de-Kirchhoff)
 - [3. Elementos ideales](C01-3-Elementos-ideales-de-circuito)
 - [4. Números complejos](C01-4-Numeros-complejos)
-- [5. Formulario y glosario](C01-5-Formulario-y-glosario)
-- [6. Autoevaluación](C01-6-Autoevaluacion)
+- [5. Formulario y autoevaluación](C01-5-Formulario-y-autoevaluacion)
 
 </details>
 

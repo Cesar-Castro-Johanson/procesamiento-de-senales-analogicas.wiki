@@ -1,6 +1,6 @@
 # Cap. 1 · 4. Números complejos
 
-← [Anterior: Elementos ideales](C01-3-Elementos-ideales-de-circuito) | [Índice del Cap. 1](C01-Indice) | [Siguiente: Formulario y glosario →](C01-5-Formulario-y-glosario)
+← [Anterior: Elementos ideales](C01-3-Elementos-ideales-de-circuito) | [Índice del Cap. 1](C01-Indice) | [Siguiente: Formulario y autoevaluación →](C01-5-Formulario-y-autoevaluacion)
 
 ## ¿Para qué sirven en circuitos?
 
@@ -131,4 +131,4 @@ Al sumar vectores colocándolos uno a continuación del otro, la suma es un lado
 
 ---
 
-← [Anterior: Elementos ideales](C01-3-Elementos-ideales-de-circuito) | [Índice del Cap. 1](C01-Indice) | [Siguiente: Formulario y glosario →](C01-5-Formulario-y-glosario)
+← [Anterior: Elementos ideales](C01-3-Elementos-ideales-de-circuito) | [Índice del Cap. 1](C01-Indice) | [Siguiente: Formulario y autoevaluación →](C01-5-Formulario-y-autoevaluacion)

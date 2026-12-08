@@ -12,8 +12,7 @@ Repaso del Capítulo 1 del libro (*Circuit Fundamentals*). Cubre las variables c
 | [2. Leyes de Kirchhoff](C01-2-Leyes-de-Kirchhoff) | KVL y KCL paso a paso, un circuito resuelto completo con balance de potencia, errores frecuentes |
 | [3. Elementos ideales de circuito](C01-3-Elementos-ideales-de-circuito) | Resistor, corto y abierto, fuentes independientes, circuitos imposibles, fuentes dependientes, capacitor e inductor, DC y AC |
 | [4. Números complejos](C01-4-Numeros-complejos) | Formas rectangular, polar y exponencial, operaciones, fórmula de Euler, fasor giratorio, propiedades |
-| [5. Formulario y glosario](C01-5-Formulario-y-glosario) | Todas las fórmulas en tablas y vocabulario español–inglés |
-| [6. Autoevaluación](C01-6-Autoevaluacion) | 20 preguntas con respuesta desplegable |
+| [5. Formulario y autoevaluación](C01-5-Formulario-y-autoevaluacion) | Fórmulas en tablas, glosario español–inglés y 20 preguntas con respuesta desplegable |
 
 ## Mapa de ideas
 
@@ -38,7 +37,7 @@ flowchart LR
 2. Sigue el circuito de cuatro elementos de [Leyes de Kirchhoff](C01-2-Leyes-de-Kirchhoff) hasta comprobar que la suma de potencias es cero.
 3. Repasa los [elementos ideales](C01-3-Elementos-ideales-de-circuito) y sus relaciones $v$–$i$, en especial cómo el capacitor y el inductor almacenan y devuelven energía.
 4. Practica [números complejos](C01-4-Numeros-complejos) antes de los Capítulos 3 y 4.
-5. Cierra con la [autoevaluación](C01-6-Autoevaluacion) y luego resuelve los ejercicios del libro.
+5. Cierra con el [formulario y la autoevaluación](C01-5-Formulario-y-autoevaluacion) y luego resuelve los ejercicios del libro.
 
 ---
 
