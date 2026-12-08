@@ -15,6 +15,7 @@ Bienvenido/a. Este wiki es una **guía de repaso y consulta rápida** del libro 
 | [Capítulo 3](C03-Indice) | Circuitos para el procesamiento de señales | Op-amps · Derivadores e integradores · Sistemas LTI · Circuitos RC y RL · Orden n |
 | [Capítulo 4](C04-Indice) | Fasores y estado estacionario sinusoidal | Fasores · Impedancia · Método fasorial · Potencia promedio · Resonancia |
 | [Capítulo 5](C05-Indice) | Respuesta en frecuencia de sistemas LTI | H(ω) · Filtros · Propiedades · Decibeles · Entradas multifrecuencia |
+| [Capítulo 6](C06-Indice) | Series de Fourier y respuesta a señales periódicas | Serie de Fourier · Coeficientes · Gibbs · Respuesta LTI · Parseval · THD |
 
 *Los siguientes capítulos se irán agregando durante el curso.*
 

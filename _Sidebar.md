@@ -65,3 +65,16 @@
 - [6. Formulario y autoevaluación](C05-6-Formulario-y-autoevaluacion)
 
 </details>
+
+<details>
+<summary><b>Cap. 6 — Series de Fourier</b></summary>
+
+- [Índice del capítulo](C06-Indice)
+- [1. Señales periódicas y series de Fourier](C06-1-Senales-periodicas-y-series-de-Fourier)
+- [2. Coeficientes de Fourier](C06-2-Coeficientes-de-Fourier)
+- [3. Propiedades y fenómeno de Gibbs](C06-3-Propiedades-y-fenomeno-de-Gibbs)
+- [4. Respuesta LTI a entradas periódicas](C06-4-Respuesta-LTI-a-entradas-periodicas)
+- [5. Potencia, Parseval y distorsión](C06-5-Potencia-Parseval-y-distorsion)
+- [6. Formulario y autoevaluación](C06-6-Formulario-y-autoevaluacion)
+
+</details>

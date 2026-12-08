@@ -1,6 +1,6 @@
 # Cap. 5 · 6. Formulario y autoevaluación
 
-← [Anterior: Sistemas resonantes y no disipativos](C05-5-Sistemas-resonantes-y-no-disipativos) | [Índice del Cap. 5](C05-Indice)
+← [Anterior: Sistemas resonantes y no disipativos](C05-5-Sistemas-resonantes-y-no-disipativos) | [Índice del Cap. 5](C05-Indice) | [Siguiente: Capítulo 6 →](C06-Indice)
 
 ## Formulario del Capítulo 5
 
@@ -245,4 +245,4 @@ $H(\omega_0) = 1/R \to \infty$. Sin resistencia el sistema no es disipativo: las
 
 ---
 
-← [Anterior: Sistemas resonantes y no disipativos](C05-5-Sistemas-resonantes-y-no-disipativos) | [Índice del Cap. 5](C05-Indice)
+← [Anterior: Sistemas resonantes y no disipativos](C05-5-Sistemas-resonantes-y-no-disipativos) | [Índice del Cap. 5](C05-Indice) | [Siguiente: Capítulo 6 →](C06-Indice)
