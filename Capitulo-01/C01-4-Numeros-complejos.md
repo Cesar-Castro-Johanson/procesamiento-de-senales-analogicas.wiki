@@ -2,111 +2,132 @@
 
 ← [Anterior: Elementos ideales](C01-3-Elementos-ideales-de-circuito) | [Índice del Cap. 1](C01-Indice) | [Siguiente: Formulario y glosario →](C01-5-Formulario-y-glosario)
 
-El análisis de circuitos resistivos en DC usa solo números reales. En cambio, calcular la respuesta de circuitos con capacitores e inductores a señales variables en el tiempo (AC) exige resolver ecuaciones diferenciales, y los **números complejos** las simplifican enormemente. Los usaremos desde el Capítulo 3, y son la base de Fourier y Laplace más adelante. Conviene dominarlos **antes** de seguir.
+## ¿Para qué sirven en circuitos?
 
-> En electrónica la unidad imaginaria se escribe $j$ (para no confundirla con la corriente $i$):
+Los circuitos resistivos en DC (Capítulo 2) solo necesitan números reales. En cambio, la respuesta de circuitos con capacitores e inductores exige resolver **ecuaciones diferenciales**, y los números complejos las simplifican muchísimo:
+
+- **Capítulo 3:** circuitos RC y RL de primer orden con entradas sinusoidales.
+- **Capítulo 4 en adelante:** análisis de circuitos AC con aritmética compleja (fasores).
+- **Más adelante:** series y transformadas de Fourier y transformada de Laplace.
+
+Conviene dominar este tema **antes** de llegar a los Capítulos 3 y 4. El libro incluye un repaso completo en el Apéndice A.
+
+> En electrónica la unidad imaginaria se escribe $j$ para no confundirla con la corriente $i$:
 >
 > $$j = \sqrt{-1}, \qquad j^2 = -1, \qquad \frac{1}{j} = -j$$
 
-## Tres formas de escribir un número complejo
+## Tres formas del mismo número
 
-| Forma | Expresión | Útil para |
+| Forma | Expresión | Más cómoda para |
 |---|---|---|
 | **Rectangular** | $z = a + jb$ | Sumar y restar |
-| **Polar** | $z = r\angle\theta$ | Multiplicar y dividir |
-| **Exponencial** | $z = r\,e^{j\theta}$ | Multiplicar, dividir, derivar e integrar |
+| **Polar** | $z = r\angle\theta$ | Multiplicar y dividir (en papel) |
+| **Exponencial** | $z = r\,e^{j\theta}$ | Multiplicar, dividir, derivar, integrar |
 
-Aquí $a$ es la **parte real**, $b$ la **parte imaginaria**, $r$ el **módulo** (magnitud) y $\theta$ el **ángulo** (argumento).
+$a$ es la **parte real**, $b$ la **parte imaginaria**, $r = |z|$ el **módulo** y $\theta$ el **ángulo** (argumento).
 
-![Forma rectangular y polar de un número complejo](Capitulo-01/images/fig16_forma_rectangular_polar.svg)
+![Forma rectangular y polar; cuidado con el cuadrante](Capitulo-01/images/fig24_rectangular_polar.svg)
 
 ### Conversiones
 
-$$r = \sqrt{a^2 + b^2}, \qquad \theta = \arctan\frac{b}{a} \;\;(\text{ajustado al cuadrante})$$
+$$r = \sqrt{a^2 + b^2}, \qquad \theta = \arctan\frac{b}{a} \;\;(\text{corregido según el cuadrante})$$
 
 $$a = r\cos\theta, \qquad b = r\sin\theta$$
 
-> **Cuidado con el cuadrante.** La calculadora devuelve $\arctan(b/a)$ solo entre $-90^\circ$ y $90^\circ$. Dibuja siempre el número en el plano complejo: si $a < 0$, hay que sumar o restar $180^\circ$ al resultado (en la figura, $B = -2 + j2$ tiene $\theta = 135^\circ$, no $-45^\circ$).
+> **Cuidado con el cuadrante.** La calculadora devuelve $\arctan(b/a)$ solo entre $-90^\circ$ y $90^\circ$. Si $a < 0$, el número está en el 2.º o 3.er cuadrante y hay que sumar o restar $180^\circ$. Dibuja siempre el número antes de dar el ángulo. Muchas calculadoras y lenguajes tienen la función `atan2(b, a)`, que ya resuelve esto.
 
-> **Ejemplo 1.** Convierte a forma polar y exponencial: $A = 4 + j3$ y $B = -2 + j2$. Convierte también $10\angle 60^\circ$ a forma rectangular.
+> **Ejemplo 1 (conversiones).**
 >
-> - $|A| = \sqrt{16 + 9} = 5$, $\theta_A = \arctan(3/4) = 36{,}87^\circ$ → $A = 5\angle 36{,}87^\circ = 5\,e^{j\,0{,}6435}$
-> - $|B| = \sqrt{4 + 4} = 2\sqrt2 \approx 2{,}83$, $\theta_B = 135^\circ$ → $B = 2\sqrt2\,e^{j\,3\pi/4}$
-> - $10\angle 60^\circ = 10\cos 60^\circ + j\,10\sin 60^\circ = 5 + j\,8{,}66$
+> - $A = 4 + j3$: $\;|A| = \sqrt{16 + 9} = 5$, $\;\theta = \arctan(3/4) = 36{,}87^\circ$ → $A = 5\angle 36{,}87^\circ = 5\,e^{j0{,}6435}$.
+> - $B = -2 + j2$: $\;|B| = \sqrt{8} = 2\sqrt2 \approx 2{,}83$. Está en el 2.º cuadrante, así que $\theta = 180^\circ - 45^\circ = 135^\circ$ → $B = 2\sqrt2\,e^{j3\pi/4}$.
+> - $10\angle 60^\circ = 10\cos 60^\circ + j\,10\sin 60^\circ = 5 + j8{,}66$.
 
 ## Operaciones
 
-**Suma y resta** (forma rectangular, se opera parte real con parte real y parte imaginaria con parte imaginaria):
+**Suma y resta:** en forma rectangular, parte real con parte real y parte imaginaria con parte imaginaria.
 
 $$(a_1 + jb_1) \pm (a_2 + jb_2) = (a_1 \pm a_2) + j(b_1 \pm b_2)$$
 
-**Multiplicación y división** (forma exponencial o polar):
+**Multiplicación y división:** en forma exponencial o polar.
 
-$$r_1 e^{j\theta_1}\cdot r_2 e^{j\theta_2} = r_1 r_2\, e^{j(\theta_1+\theta_2)}, \qquad \frac{r_1 e^{j\theta_1}}{r_2 e^{j\theta_2}} = \frac{r_1}{r_2}\, e^{j(\theta_1-\theta_2)}$$
+$$r_1 e^{j\theta_1} \cdot r_2 e^{j\theta_2} = r_1 r_2\, e^{j(\theta_1 + \theta_2)} \qquad\qquad \frac{r_1 e^{j\theta_1}}{r_2 e^{j\theta_2}} = \frac{r_1}{r_2}\, e^{j(\theta_1 - \theta_2)}$$
 
-**Conjugado:** si $z = a + jb$, entonces $z^* = a - jb$, y se cumple $z\,z^* = a^2 + b^2 = |z|^2$.
+![Multiplicar es escalar y rotar](Capitulo-01/images/fig25_multiplicacion.svg)
 
-> **Ejemplo 2.** Con $A = 4 + j3$ y $B = -2 + j2$ calcula $|A+B|$, $|A-B|$, $AB$ y $A/B$.
+Multiplicar por un complejo **escala** (por su módulo) y **rota** (por su ángulo). En particular, multiplicar por $j = 1\angle 90^\circ$ rota $90^\circ$ sin cambiar el tamaño: $j(3 + j) = -1 + j3$.
+
+**Conjugado:** si $z = a + jb = r\,e^{j\theta}$, entonces $z^* = a - jb = r\,e^{-j\theta}$, y además
+
+$$z\,z^* = a^2 + b^2 = |z|^2$$
+
+El conjugado sirve para dividir en forma rectangular: se multiplican numerador y denominador por el conjugado del denominador, y el denominador queda real.
+
+> **Ejemplo 2 (operaciones con $A = 4 + j3$ y $B = -2 + j2$).**
 >
-> - $A + B = 2 + j5$ → $|A+B| = \sqrt{4+25} = \sqrt{29} \approx 5{,}39$
-> - $A - B = 6 + j1$ → $|A-B| = \sqrt{36+1} = \sqrt{37} \approx 6{,}08$
-> - **Producto** en forma exponencial: módulo $5 \times 2\sqrt2 = 14{,}14$, ángulo $36{,}87^\circ + 135^\circ = 171{,}87^\circ$. En forma rectangular: $AB = -14 + j2$.
->   Comprobación directa: $(4+j3)(-2+j2) = -8 + j8 - j6 + j^2 6 = -14 + j2$ ✔
-> - **Cociente**: módulo $5 / 2\sqrt2 = 1{,}768$, ángulo $36{,}87^\circ - 135^\circ = -98{,}13^\circ$. En forma rectangular: $A/B = -0{,}25 - j1{,}75$.
->   Comprobación (multiplicando arriba y abajo por el conjugado de $B$): $\dfrac{(4+j3)(-2-j2)}{(-2+j2)(-2-j2)} = \dfrac{-2 - j14}{8} = -0{,}25 - j1{,}75$ ✔
+> - $A + B = 2 + j5$, $\;|A + B| = \sqrt{29} \approx 5{,}39$.
+> - $A - B = 6 + j1$, $\;|A - B| = \sqrt{37} \approx 6{,}08$.
+> - **Producto en forma exponencial:** módulo $5 \times 2\sqrt2 \approx 14{,}14$, ángulo $36{,}87^\circ + 135^\circ = 171{,}87^\circ$.
+>   **En forma rectangular:** $(4 + j3)(-2 + j2) = -8 + j8 - j6 + j^2 6 = -14 + j2$ ✔.
+> - **Cociente en forma exponencial:** módulo $5/(2\sqrt2) \approx 1{,}77$, ángulo $36{,}87^\circ - 135^\circ = -98{,}13^\circ$.
+>   **Con el conjugado:** $\dfrac{(4 + j3)(-2 - j2)}{(-2 + j2)(-2 - j2)} = \dfrac{-2 - j14}{8} = -0{,}25 - j1{,}75$ ✔.
 
 ## Fórmula de Euler
 
 $$e^{j\theta} = \cos\theta + j\sin\theta$$
 
-![Fórmula de Euler en el círculo unitario](Capitulo-01/images/fig17_euler.svg)
+![Fórmula de Euler en el círculo unitario](Capitulo-01/images/fig26_euler.svg)
 
-$e^{j\theta}$ es un número complejo de **módulo 1** que se ubica sobre el círculo unitario a un ángulo $\theta$ del eje real. Valores que conviene recordar:
+$e^{j\theta}$ es un complejo de **módulo 1** sobre el círculo unitario, a un ángulo $\theta$ del eje real. Por eso $r\,e^{j\theta}$ es lo mismo que $r\angle\theta$.
 
-| $\theta$ | $e^{j\theta}$ | Valor |
-|---|---|---|
-| $0$ | $e^{j0}$ | $1$ |
-| $\pi/2$ | $e^{j\pi/2}$ | $j$ |
-| $\pi$ | $e^{j\pi}$ | $-1$ |
-| $-\pi/2$ | $e^{-j\pi/2}$ | $-j$ |
-| $2\pi$ | $e^{j2\pi}$ | $1$ |
+| $\theta$ | $0$ | $\pi/2$ | $\pi$ | $-\pi/2$ | $2\pi$ |
+|---|---|---|---|---|---|
+| $e^{j\theta}$ | $1$ | $j$ | $-1$ | $-j$ | $1$ |
 
-De la fórmula de Euler se obtienen las expresiones del seno y del coseno con exponenciales:
+De la fórmula de Euler se obtienen el coseno y el seno como combinaciones de exponenciales:
 
 $$\cos\theta = \frac{e^{j\theta} + e^{-j\theta}}{2}, \qquad \sin\theta = \frac{e^{j\theta} - e^{-j\theta}}{2j}$$
 
-### Relación con las señales sinusoidales
+### La conexión con las señales sinusoidales
+
+Si el ángulo crece con el tiempo, $\theta = \omega t$, el número $e^{j\omega t}$ **gira** sobre el círculo unitario con velocidad angular $\omega$ (en rad/s). Su proyección sobre el eje real es un coseno:
 
 $$\cos(\omega t) = \operatorname{Re}\{e^{j\omega t}\}$$
 
-El número $e^{j\omega t}$ **gira** en el plano complejo con velocidad angular $\omega$ (rad/s) mientras $t$ aumenta; su parte real es precisamente el coseno. Esta es la idea que usaremos para resolver circuitos AC.
+![El fasor giratorio y su parte real](Capitulo-01/images/fig27_fasor_coseno.svg)
 
-![Rotación de e^{j pi t/3} y espiral amortiguada](Capitulo-01/images/fig18_rotacion_espiral.svg)
+Esta es la idea central del análisis de circuitos AC: trabajar con el complejo giratorio, que es fácil de derivar y multiplicar, y al final tomar su parte real.
 
-- Izquierda: $f(t) = e^{j\pi t/3}$ avanza $60^\circ$ cada segundo y completa una vuelta en $t = 6$ s. Su módulo es siempre 1.
-- Derecha: $g(t) = e^{(-0{,}1 + j\pi/3)t}$ también gira $60^\circ$ por segundo, pero su módulo decrece como $e^{-0{,}1t}$, por lo que describe una **espiral hacia el origen**. Una parte real negativa en el exponente significa **decaimiento**.
+### Funciones complejas de variable real
+
+![Rotación pura y espiral amortiguada](Capitulo-01/images/fig28_rotacion_espiral.svg)
+
+- $f(t) = e^{j\pi t/3}$ avanza $60^\circ$ por segundo y su módulo es siempre 1: da una vuelta completa cada 6 s.
+- $g(t) = e^{(-0{,}1 + j\pi/3)t} = e^{-0{,}1t}\,e^{j\pi t/3}$ gira igual, pero su módulo decrece como $e^{-0{,}1t}$, así que describe una **espiral hacia el origen**.
+
+La **parte real** del exponente controla el tamaño (negativa → decae) y la **parte imaginaria** controla la rotación.
 
 > **Ejemplo 3.**
 >
 > - $e^{j\pi} + 1 = -1 + 1 = 0$
-> - $\left(2e^{j\pi/6}\right)\left(3e^{j\pi/3}\right) = 6\,e^{j\pi/2} = 6j$
-> - Expresa $1 - j1$ en forma exponencial: $|z| = \sqrt2$, $\theta = -\pi/4$ → $z = \sqrt2\,e^{-j\pi/4}$
+> - $\left(2e^{j\pi/6}\right)\left(3e^{j\pi/3}\right) = 6\,e^{j\pi/2} = j6$
+> - $1 - j1 = \sqrt2\,e^{-j\pi/4}$ (4.º cuadrante: $\theta = -45^\circ$)
+> - $e^{j\pi/2 \cdot m} = j^m$: vale $1, j, -1, -j, 1, \ldots$ para $m = 0, 1, 2, 3, 4, \ldots$
 
 ## Propiedades útiles
 
-Para números complejos $C$, $C_1$ y $C_2$:
+Para complejos $C$, $C_1$ y $C_2$:
 
-- $C\,C^* = |C|^2$
-- $(C_1 C_2)^* = C_1^*\,C_2^*$
-- $|C_1 C_2| = |C_1|\,|C_2|$
-- $\left|\dfrac{1}{C}\right| = \dfrac{1}{|C|}$ y $\left|\dfrac{C_1}{C_2}\right| = \dfrac{|C_1|}{|C_2|}$
-- **Desigualdad triangular:** $|C_1 + C_2| \le |C_1| + |C_2|$
+| Propiedad | Fórmula |
+|---|---|
+| Módulo al cuadrado | $C\,C^* = \lvert C\rvert^2$ |
+| Conjugado de un producto | $(C_1 C_2)^* = C_1^*\,C_2^*$ |
+| Módulo de un producto | $\lvert C_1 C_2\rvert = \lvert C_1\rvert\,\lvert C_2\rvert$ |
+| Módulo de un cociente | $\left\lvert \dfrac{C_1}{C_2}\right\rvert = \dfrac{\lvert C_1\rvert}{\lvert C_2\rvert}$, en particular $\left\lvert\dfrac{1}{C}\right\rvert = \dfrac{1}{\lvert C\rvert}$ |
+| Desigualdad triangular | $\lvert C_1 + C_2\rvert \le \lvert C_1\rvert + \lvert C_2\rvert$ |
 
-![Desigualdad triangular en el plano complejo](Capitulo-01/images/fig19_desigualdad_triangular.svg)
+![Desigualdad triangular en el plano complejo](Capitulo-01/images/fig29_desigualdad_triangular.svg)
 
-*Al sumar vectores punta con cola, el vector suma es un lado del triángulo y no puede ser más largo que la suma de los otros dos.*
-
-> Para repasar con más detalle, el libro incluye el Apéndice A (números complejos, funciones y variables complejas). Lo ideal es resolver los ejercicios de números complejos del final del capítulo antes de pasar a los Capítulos 3 y 4.
+Al sumar vectores colocándolos uno a continuación del otro, la suma es un lado del triángulo y no puede ser más larga que los otros dos lados juntos. La igualdad solo se da cuando $C_1$ y $C_2$ apuntan en la misma dirección.
 
 ---
 
