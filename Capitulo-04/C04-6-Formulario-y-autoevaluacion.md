@@ -1,6 +1,6 @@
 # Cap. 4 · 6. Formulario y autoevaluación
 
-← [Anterior: Resonancia](C04-5-Resonancia) | [Índice del Cap. 4](C04-Indice)
+← [Anterior: Resonancia](C04-5-Resonancia) | [Índice del Cap. 4](C04-Indice) | [Siguiente: Capítulo 5 →](C05-Indice)
 
 ## Formulario del Capítulo 4
 
@@ -252,4 +252,4 @@ El RC es **disipativo**: el resistor convierte la energía en calor y $R + \frac
 
 ---
 
-← [Anterior: Resonancia](C04-5-Resonancia) | [Índice del Cap. 4](C04-Indice)
+← [Anterior: Resonancia](C04-5-Resonancia) | [Índice del Cap. 4](C04-Indice) | [Siguiente: Capítulo 5 →](C05-Indice)

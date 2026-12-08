@@ -14,6 +14,7 @@ Bienvenido/a. Este wiki es una **guía de repaso y consulta rápida** del libro 
 | [Capítulo 2](C02-Indice) | Análisis de circuitos resistivos lineales | Serie y paralelo · Nodos y mallas · Superposición · Thevenin y Norton · Máxima potencia |
 | [Capítulo 3](C03-Indice) | Circuitos para el procesamiento de señales | Op-amps · Derivadores e integradores · Sistemas LTI · Circuitos RC y RL · Orden n |
 | [Capítulo 4](C04-Indice) | Fasores y estado estacionario sinusoidal | Fasores · Impedancia · Método fasorial · Potencia promedio · Resonancia |
+| [Capítulo 5](C05-Indice) | Respuesta en frecuencia de sistemas LTI | H(ω) · Filtros · Propiedades · Decibeles · Entradas multifrecuencia |
 
 *Los siguientes capítulos se irán agregando durante el curso.*
 

@@ -52,3 +52,16 @@
 - [6. Formulario y autoevaluación](C04-6-Formulario-y-autoevaluacion)
 
 </details>
+
+<details>
+<summary><b>Cap. 5 — Respuesta en frecuencia</b></summary>
+
+- [Índice del capítulo](C05-Indice)
+- [1. Respuesta en frecuencia](C05-1-Respuesta-en-frecuencia)
+- [2. Propiedades de H(ω)](C05-2-Propiedades-de-H)
+- [3. Respuesta a cosinusoides y dB](C05-3-Respuesta-a-cosinusoides)
+- [4. Entradas multifrecuencia](C05-4-Entradas-multifrecuencia)
+- [5. Sistemas resonantes y no disipativos](C05-5-Sistemas-resonantes-y-no-disipativos)
+- [6. Formulario y autoevaluación](C05-6-Formulario-y-autoevaluacion)
+
+</details>
