@@ -1,6 +1,6 @@
 # Cap. 3 · 6. Formulario y autoevaluación
 
-← [Anterior: Sistemas de orden n](C03-5-Sistemas-de-orden-n) | [Índice del Cap. 3](C03-Indice)
+← [Anterior: Sistemas de orden n](C03-5-Sistemas-de-orden-n) | [Índice del Cap. 3](C03-Indice) | [Siguiente: Capítulo 4 →](C04-Indice)
 
 ## Formulario del Capítulo 3
 
@@ -255,4 +255,4 @@ Raíces $\pm 2$: el término $e^{2t}$ crece sin límite, así que el sistema **n
 
 ---
 
-← [Anterior: Sistemas de orden n](C03-5-Sistemas-de-orden-n) | [Índice del Cap. 3](C03-Indice)
+← [Anterior: Sistemas de orden n](C03-5-Sistemas-de-orden-n) | [Índice del Cap. 3](C03-Indice) | [Siguiente: Capítulo 4 →](C04-Indice)

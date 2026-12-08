@@ -56,9 +56,9 @@ $$r_1 e^{j\theta_1} \cdot r_2 e^{j\theta_2} = r_1 r_2\, e^{j(\theta_1 + \theta_2
 
 Multiplicar por un complejo **escala** (por su módulo) y **rota** (por su ángulo). En particular, multiplicar por $j = 1\angle 90^\circ$ rota $90^\circ$ sin cambiar el tamaño: $j(3 + j) = -1 + j3$.
 
-**Conjugado:** si $z = a + jb = r\,e^{j\theta}$, entonces $z^* = a - jb = r\,e^{-j\theta}$, y además
+**Conjugado:** si $z = a + jb = r\,e^{j\theta}$, entonces $z^{\ast} = a - jb = r\,e^{-j\theta}$, y además
 
-$$z\,z^* = a^2 + b^2 = |z|^2$$
+$$z\,z^{\ast} = a^2 + b^2 = |z|^2$$
 
 El conjugado sirve para dividir en forma rectangular: se multiplican numerador y denominador por el conjugado del denominador, y el denominador queda real.
 
@@ -119,8 +119,8 @@ Para complejos $C$, $C_1$ y $C_2$:
 
 | Propiedad | Fórmula |
 |---|---|
-| Módulo al cuadrado | $C\,C^* = \lvert C\rvert^2$ |
-| Conjugado de un producto | $(C_1 C_2)^* = C_1^*\,C_2^*$ |
+| Módulo al cuadrado | $C\,C^{\ast} = \lvert C\rvert^2$ |
+| Conjugado de un producto | $(C_1 C_2)^{\ast} = C_1^{\ast}\,C_2^{\ast}$ |
 | Módulo de un producto | $\lvert C_1 C_2\rvert = \lvert C_1\rvert\,\lvert C_2\rvert$ |
 | Módulo de un cociente | $\left\lvert \dfrac{C_1}{C_2}\right\rvert = \dfrac{\lvert C_1\rvert}{\lvert C_2\rvert}$, en particular $\left\lvert\dfrac{1}{C}\right\rvert = \dfrac{1}{\lvert C\rvert}$ |
 | Desigualdad triangular | $\lvert C_1 + C_2\rvert \le \lvert C_1\rvert + \lvert C_2\rvert$ |

@@ -39,3 +39,16 @@
 - [6. Formulario y autoevaluación](C03-6-Formulario-y-autoevaluacion)
 
 </details>
+
+<details>
+<summary><b>Cap. 4 — Fasores y estado estacionario</b></summary>
+
+- [Índice del capítulo](C04-Indice)
+- [1. Fasores](C04-1-Fasores)
+- [2. Impedancia y método fasorial](C04-2-Impedancia-y-metodo-fasorial)
+- [3. Análisis en estado estacionario](C04-3-Analisis-en-estado-estacionario)
+- [4. Potencia promedio y disponible](C04-4-Potencia-promedio-y-disponible)
+- [5. Resonancia](C04-5-Resonancia)
+- [6. Formulario y autoevaluación](C04-6-Formulario-y-autoevaluacion)
+
+</details>

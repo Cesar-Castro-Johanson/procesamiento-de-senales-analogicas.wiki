@@ -38,4 +38,4 @@ flowchart LR
 
 ---
 
-← [Capítulo anterior: Capítulo 2](C02-Indice) | [Inicio](Home)
+← [Capítulo anterior: Capítulo 2](C02-Indice) | [Inicio](Home) | [Siguiente capítulo: Capítulo 4 →](C04-Indice)

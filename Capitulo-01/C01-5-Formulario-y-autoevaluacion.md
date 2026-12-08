@@ -49,7 +49,7 @@
 | Euler | $e^{j\theta} = \cos\theta + j\sin\theta$ |
 | Producto | $r_1 r_2\,e^{j(\theta_1 + \theta_2)}$ |
 | Cociente | $\dfrac{r_1}{r_2}\,e^{j(\theta_1 - \theta_2)}$ |
-| Conjugado | $z^* = a - jb = r\,e^{-j\theta}$, $\;z\,z^* = r^2$ |
+| Conjugado | $z^{\ast} = a - jb = r\,e^{-j\theta}$, $\;z\,z^{\ast} = r^2$ |
 | Coseno y seno | $\cos\theta = \dfrac{e^{j\theta} + e^{-j\theta}}{2}$, $\;\sin\theta = \dfrac{e^{j\theta} - e^{-j\theta}}{2j}$ |
 | Señal sinusoidal | $\cos\omega t = \mathrm{Re}\lbrace e^{j\omega t}\rbrace$ |
 
@@ -80,7 +80,7 @@
 | Corriente continua / alterna | DC / AC | Señales constantes / variables en el tiempo |
 | Parte real / imaginaria | real / imaginary part | $a$ y $b$ de $a + jb$ |
 | Módulo / ángulo | magnitude / angle | $r$ y $\theta$ de $r\angle\theta$ |
-| Conjugado | complex conjugate | $z^* = a - jb$ |
+| Conjugado | complex conjugate | $z^{\ast} = a - jb$ |
 
 ## Autoevaluación
 
@@ -230,12 +230,12 @@ $|z| = \sqrt{18} = 3\sqrt2 \approx 4{,}24$. Está en el **3.er cuadrante**, así
 El producto es $6\,e^{j\pi/2} = j6$, y $e^{j\pi} + 1 = 0$.
 </details>
 
-**18.** Si $A = 3 + j4$, ¿cuánto valen $A\,A^*$ y $|1/A|$?
+**18.** Si $A = 3 + j4$, ¿cuánto valen $A\,A^{\ast}$ y $|1/A|$?
 
 <details>
 <summary>Ver respuesta</summary>
 
-$A\,A^* = 3^2 + 4^2 = 25$ y $|1/A| = 1/|A| = 1/5 = 0{,}2$.
+$A\,A^{\ast} = 3^2 + 4^2 = 25$ y $|1/A| = 1/|A| = 1/5 = 0{,}2$.
 </details>
 
 **19.** ¿Qué le pasa a un complejo cuando se multiplica por $j$?
