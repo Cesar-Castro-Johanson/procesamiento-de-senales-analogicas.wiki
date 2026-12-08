@@ -142,4 +142,4 @@ El primero **gira** sobre el círculo unitario con velocidad angular $\omega$. E
 
 ---
 
-← [Anterior: Formulario y glosario](5-Formulario-y-glosario) | [Inicio](Home)
+← [Anterior: Formulario y glosario](5-Formulario-y-glosario) | [Inicio](Home) | [Siguiente: Capítulo 2 →](C2-1-Combinaciones-de-resistores-y-fuentes)
