@@ -1,6 +1,6 @@
 # Cap. 2 · 6. Formulario y autoevaluación
 
-← [Anterior: Máxima transferencia de potencia](C02-5-Maxima-transferencia-de-potencia) | [Índice del Cap. 2](C02-Indice)
+← [Anterior: Máxima transferencia de potencia](C02-5-Maxima-transferencia-de-potencia) | [Índice del Cap. 2](C02-Indice) | [Siguiente: Capítulo 3 →](C03-Indice)
 
 ## Formulario del Capítulo 2
 
@@ -129,4 +129,4 @@ Porque la red tiene una **fuente dependiente**: su efecto no se puede representa
 
 ---
 
-← [Anterior: Máxima transferencia de potencia](C02-5-Maxima-transferencia-de-potencia) | [Índice del Cap. 2](C02-Indice)
+← [Anterior: Máxima transferencia de potencia](C02-5-Maxima-transferencia-de-potencia) | [Índice del Cap. 2](C02-Indice) | [Siguiente: Capítulo 3 →](C03-Indice)

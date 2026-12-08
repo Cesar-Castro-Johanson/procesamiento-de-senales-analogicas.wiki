@@ -26,3 +26,16 @@
 - [6. Formulario y autoevaluación](C02-6-Formulario-y-autoevaluacion)
 
 </details>
+
+<details>
+<summary><b>Cap. 3 — Procesamiento de señales</b></summary>
+
+- [Índice del capítulo](C03-Indice)
+- [1. Amplificadores operacionales](C03-1-Amplificadores-operacionales)
+- [2. Derivadores e integradores](C03-2-Derivadores-e-integradores)
+- [3. Sistemas LTI](C03-3-Sistemas-LTI)
+- [4. Circuitos RC y RL](C03-4-Circuitos-RC-y-RL)
+- [5. Sistemas de orden n](C03-5-Sistemas-de-orden-n)
+- [6. Formulario y autoevaluación](C03-6-Formulario-y-autoevaluacion)
+
+</details>

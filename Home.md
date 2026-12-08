@@ -12,6 +12,7 @@ Bienvenido/a. Este wiki es una **guía de repaso y consulta rápida** del libro 
 |---|---|---|
 | [Capítulo 1](C01-Indice) | Fundamentos de circuitos | Voltaje, corriente y potencia · Leyes de Kirchhoff · Elementos ideales · Números complejos |
 | [Capítulo 2](C02-Indice) | Análisis de circuitos resistivos lineales | Serie y paralelo · Nodos y mallas · Superposición · Thevenin y Norton · Máxima potencia |
+| [Capítulo 3](C03-Indice) | Circuitos para el procesamiento de señales | Op-amps · Derivadores e integradores · Sistemas LTI · Circuitos RC y RL · Orden n |
 
 *Los siguientes capítulos se irán agregando durante el curso.*
 
