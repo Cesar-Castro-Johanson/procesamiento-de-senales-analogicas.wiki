@@ -91,7 +91,7 @@ $$\cos\theta = \frac{e^{j\theta} + e^{-j\theta}}{2}, \qquad \sin\theta = \frac{e
 
 Si el ángulo crece con el tiempo, $\theta = \omega t$, el número $e^{j\omega t}$ **gira** sobre el círculo unitario con velocidad angular $\omega$ (en rad/s). Su proyección sobre el eje real es un coseno:
 
-$$\cos(\omega t) = \operatorname{Re}\{e^{j\omega t}\}$$
+$$\cos(\omega t) = \mathrm{Re}\lbrace e^{j\omega t}\rbrace$$
 
 ![El fasor giratorio y su parte real](Capitulo-01/images/fig27_fasor_coseno.svg)
 

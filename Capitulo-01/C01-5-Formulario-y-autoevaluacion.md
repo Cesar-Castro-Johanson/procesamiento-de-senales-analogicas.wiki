@@ -51,7 +51,7 @@
 | Cociente | $\dfrac{r_1}{r_2}\,e^{j(\theta_1 - \theta_2)}$ |
 | Conjugado | $z^* = a - jb = r\,e^{-j\theta}$, $\;z\,z^* = r^2$ |
 | Coseno y seno | $\cos\theta = \dfrac{e^{j\theta} + e^{-j\theta}}{2}$, $\;\sin\theta = \dfrac{e^{j\theta} - e^{-j\theta}}{2j}$ |
-| Señal sinusoidal | $\cos\omega t = \operatorname{Re}\{e^{j\omega t}\}$ |
+| Señal sinusoidal | $\cos\omega t = \mathrm{Re}\lbrace e^{j\omega t}\rbrace$ |
 
 ## Glosario (español – inglés)
 
