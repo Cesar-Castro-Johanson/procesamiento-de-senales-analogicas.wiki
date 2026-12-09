@@ -1,6 +1,6 @@
 # Cap. 6 · 6. Formulario y autoevaluación
 
-← [Anterior: Potencia, Parseval y distorsión](C06-5-Potencia-Parseval-y-distorsion) | [Índice del Cap. 6](C06-Indice)
+← [Anterior: Potencia, Parseval y distorsión](C06-5-Potencia-Parseval-y-distorsion) | [Índice del Cap. 6](C06-Indice) | [Siguiente: Capítulo 7 →](C07-Indice)
 
 ## Formulario del Capítulo 6
 
@@ -251,4 +251,4 @@ $\frac{B^2}{4A^2} = \frac{0{,}01}{4\cdot 4} = 0{,}000625 = 0{,}0625\ \%$.
 
 ---
 
-← [Anterior: Potencia, Parseval y distorsión](C06-5-Potencia-Parseval-y-distorsion) | [Índice del Cap. 6](C06-Indice)
+← [Anterior: Potencia, Parseval y distorsión](C06-5-Potencia-Parseval-y-distorsion) | [Índice del Cap. 6](C06-Indice) | [Siguiente: Capítulo 7 →](C07-Indice)

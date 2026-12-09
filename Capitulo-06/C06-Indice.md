@@ -39,4 +39,4 @@ flowchart LR
 
 ---
 
-← [Capítulo anterior: Capítulo 5](C05-Indice) | [Inicio](Home)
+← [Capítulo anterior: Capítulo 5](C05-Indice) | [Inicio](Home) | [Siguiente capítulo: Capítulo 7 →](C07-Indice)

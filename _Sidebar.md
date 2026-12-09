@@ -78,3 +78,16 @@
 - [6. Formulario y autoevaluación](C06-6-Formulario-y-autoevaluacion)
 
 </details>
+
+<details>
+<summary><b>Cap. 7 — Transformada de Fourier</b></summary>
+
+- [Índice del capítulo](C07-Indice)
+- [1. La transformada de Fourier](C07-1-Transformada-de-Fourier)
+- [2. Pares de transformadas](C07-2-Pares-de-transformadas)
+- [3. Propiedades](C07-3-Propiedades-de-la-transformada)
+- [4. Energía y ancho de banda](C07-4-Energia-y-ancho-de-banda)
+- [5. Respuesta de sistemas LTI](C07-5-Respuesta-LTI-a-senales-de-energia)
+- [6. Formulario y autoevaluación](C07-6-Formulario-y-autoevaluacion)
+
+</details>
