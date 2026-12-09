@@ -1,6 +1,6 @@
 # Cap. 7 · 6. Formulario y autoevaluación
 
-← [Anterior: Respuesta de sistemas LTI](C07-5-Respuesta-LTI-a-senales-de-energia) | [Índice del Cap. 7](C07-Indice)
+← [Anterior: Respuesta de sistemas LTI](C07-5-Respuesta-LTI-a-senales-de-energia) | [Índice del Cap. 7](C07-Indice) | [Siguiente: Capítulo 8 →](C08-Indice)
 
 ## Formulario del Capítulo 7
 
@@ -252,4 +252,4 @@ Divisor de voltaje: $H(\omega) = \dfrac{2}{2 + j\omega}$. Entonces $Y = \dfrac{2
 
 ---
 
-← [Anterior: Respuesta de sistemas LTI](C07-5-Respuesta-LTI-a-senales-de-energia) | [Índice del Cap. 7](C07-Indice)
+← [Anterior: Respuesta de sistemas LTI](C07-5-Respuesta-LTI-a-senales-de-energia) | [Índice del Cap. 7](C07-Indice) | [Siguiente: Capítulo 8 →](C08-Indice)

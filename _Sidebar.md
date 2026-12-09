@@ -91,3 +91,15 @@
 - [6. Formulario y autoevaluación](C07-6-Formulario-y-autoevaluacion)
 
 </details>
+
+<details>
+<summary><b>Cap. 8 — Modulación y radio AM</b></summary>
+
+- [Índice del capítulo](C08-Indice)
+- [1. Modulación y mezcladores](C08-1-Modulacion-y-mezcladores)
+- [2. Demodulación coherente](C08-2-Demodulacion-coherente)
+- [3. Detección de envolvente](C08-3-Deteccion-de-envolvente)
+- [4. Receptor superheterodino](C08-4-Receptor-superheterodino)
+- [5. Formulario y autoevaluación](C08-5-Formulario-y-autoevaluacion)
+
+</details>

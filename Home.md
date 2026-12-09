@@ -17,6 +17,7 @@ Bienvenido/a. Este wiki es una **guía de repaso y consulta rápida** del libro 
 | [Capítulo 5](C05-Indice) | Respuesta en frecuencia de sistemas LTI | H(ω) · Filtros · Propiedades · Decibeles · Entradas multifrecuencia |
 | [Capítulo 6](C06-Indice) | Series de Fourier y respuesta a señales periódicas | Serie de Fourier · Coeficientes · Gibbs · Respuesta LTI · Parseval · THD |
 | [Capítulo 7](C07-Indice) | Transformada de Fourier y señales de energía | Transformada · Pares · Propiedades · Energía · Ancho de banda · Respuesta LTI |
+| [Capítulo 8](C08-Indice) | Modulación y radio AM | Modulación · Mezclador · Demodulación coherente · Detección de envolvente · Superheterodino |
 
 *Los siguientes capítulos se irán agregando durante el curso.*
 
