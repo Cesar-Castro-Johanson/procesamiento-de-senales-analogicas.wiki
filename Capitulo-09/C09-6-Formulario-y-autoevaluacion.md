@@ -1,6 +1,6 @@
 # Cap. 9 · 6. Formulario y autoevaluación
 
-← [Anterior: Muestreo y reconstrucción](C09-5-Muestreo-y-reconstruccion) | [Índice del Cap. 9](C09-Indice)
+← [Anterior: Muestreo y reconstrucción](C09-5-Muestreo-y-reconstruccion) | [Índice del Cap. 9](C09-Indice) | [Siguiente: Capítulo 10 →](C10-Indice)
 
 ## Formulario del Capítulo 9
 
@@ -255,4 +255,4 @@ Va **antes** del conversor A/D. Elimina lo que esté por encima de $f_s/2$ para 
 
 ---
 
-← [Anterior: Muestreo y reconstrucción](C09-5-Muestreo-y-reconstruccion) | [Índice del Cap. 9](C09-Indice)
+← [Anterior: Muestreo y reconstrucción](C09-5-Muestreo-y-reconstruccion) | [Índice del Cap. 9](C09-Indice) | [Siguiente: Capítulo 10 →](C10-Indice)
