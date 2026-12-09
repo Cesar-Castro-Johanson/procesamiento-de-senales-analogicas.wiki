@@ -1,6 +1,6 @@
 # Cap. 8 · 5. Formulario y autoevaluación
 
-← [Anterior: Receptor superheterodino](C08-4-Receptor-superheterodino) | [Índice del Cap. 8](C08-Indice)
+← [Anterior: Receptor superheterodino](C08-4-Receptor-superheterodino) | [Índice del Cap. 8](C08-Indice) | [Siguiente: Capítulo 9 →](C09-Indice)
 
 ## Formulario del Capítulo 8
 
@@ -248,4 +248,4 @@ Porque solo tiene que separar la emisora deseada de la imagen, que están a $2f_
 
 ---
 
-← [Anterior: Receptor superheterodino](C08-4-Receptor-superheterodino) | [Índice del Cap. 8](C08-Indice)
+← [Anterior: Receptor superheterodino](C08-4-Receptor-superheterodino) | [Índice del Cap. 8](C08-Indice) | [Siguiente: Capítulo 9 →](C09-Indice)

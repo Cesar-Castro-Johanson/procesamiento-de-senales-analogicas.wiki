@@ -103,3 +103,16 @@
 - [5. Formulario y autoevaluación](C08-5-Formulario-y-autoevaluacion)
 
 </details>
+
+<details>
+<summary><b>Cap. 9 — Convolución y muestreo</b></summary>
+
+- [Índice del capítulo](C09-Indice)
+- [1. Convolución](C09-1-Convolucion)
+- [2. Convolución gráfica](C09-2-Convolucion-grafica)
+- [3. El impulso δ(t)](C09-3-El-impulso)
+- [4. Señales de potencia](C09-4-Senales-de-potencia)
+- [5. Muestreo y reconstrucción](C09-5-Muestreo-y-reconstruccion)
+- [6. Formulario y autoevaluación](C09-6-Formulario-y-autoevaluacion)
+
+</details>
