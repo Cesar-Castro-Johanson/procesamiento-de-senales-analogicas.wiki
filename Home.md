@@ -21,6 +21,7 @@ Bienvenido/a. Este wiki es una **guía de repaso y consulta rápida** del libro 
 | [Capítulo 9](C09-Indice) | Convolución, impulso, muestreo y reconstrucción | Convolución · Impulso δ(t) · Respuesta al impulso · Señales de potencia · Nyquist · Aliasing |
 | [Capítulo 10](C10-Indice) | Respuesta al impulso, estabilidad, causalidad y sistemas LTIC | Respuesta al impulso · Respuesta al escalón · Estabilidad BIBO · Causalidad · Líneas de retardo |
 | [Capítulo 11](C11-Indice) | Transformada de Laplace y función de transferencia | Laplace · Polos y ROC · Fracciones parciales · Circuitos en s · Condiciones iniciales · Realimentación |
+| [Capítulo 12](C12-Indice) | Filtros analógicos y diseño de filtros pasabajos | Filtros ideales · Sallen-Key · Factor Q · Butterworth · Cascada · Pasaaltos y pasabanda |
 
 *Los siguientes capítulos se irán agregando durante el curso.*
 

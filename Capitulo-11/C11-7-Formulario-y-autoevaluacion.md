@@ -1,6 +1,6 @@
 # Cap. 11 · 7. Formulario y autoevaluación
 
-← [Anterior: Combinaciones de sistemas](C11-6-Combinaciones-de-sistemas) | [Índice del Cap. 11](C11-Indice)
+← [Anterior: Combinaciones de sistemas](C11-6-Combinaciones-de-sistemas) | [Índice del Cap. 11](C11-Indice) | [Siguiente: Capítulo 12 →](C12-Indice)
 
 ## Formulario del Capítulo 11
 
@@ -268,4 +268,4 @@ $\hat H = \frac{3}{s + 2 - 3A}$, con polo en $3A - 2$. Es estable si $A < \frac2
 
 ---
 
-← [Anterior: Combinaciones de sistemas](C11-6-Combinaciones-de-sistemas) | [Índice del Cap. 11](C11-Indice)
+← [Anterior: Combinaciones de sistemas](C11-6-Combinaciones-de-sistemas) | [Índice del Cap. 11](C11-Indice) | [Siguiente: Capítulo 12 →](C12-Indice)

@@ -142,3 +142,17 @@
 - [7. Formulario y autoevaluación](C11-7-Formulario-y-autoevaluacion)
 
 </details>
+
+<details>
+<summary><b>Cap. 12 — Diseño de filtros</b></summary>
+
+- [Índice del capítulo](C12-Indice)
+- [1. Filtros ideales](C12-1-Filtros-ideales)
+- [2. Filtros de 1er y 2º orden](C12-2-Filtros-de-primer-y-segundo-orden)
+- [3. Sistemas de 2º orden y Q](C12-3-Sistemas-de-segundo-orden-y-factor-Q)
+- [4. Filtros Butterworth](C12-4-Filtros-Butterworth)
+- [5. Implementación en cascada](C12-5-Implementacion-en-cascada)
+- [6. Otros filtros y transformaciones](C12-6-Otros-filtros-y-transformaciones)
+- [7. Formulario y autoevaluación](C12-7-Formulario-y-autoevaluacion)
+
+</details>

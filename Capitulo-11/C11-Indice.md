@@ -43,4 +43,4 @@ flowchart LR
 
 ---
 
-← [Capítulo anterior: Capítulo 10](C10-Indice) | [Inicio](Home)
+← [Capítulo anterior: Capítulo 10](C10-Indice) | [Inicio](Home) | [Siguiente capítulo: Capítulo 12 →](C12-Indice)
