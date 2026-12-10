@@ -1,6 +1,6 @@
 # Cap. 10 · 5. Formulario y autoevaluación
 
-← [Anterior: Modelos no causales y líneas de retardo](C10-4-Modelos-no-causales-y-lineas-de-retardo) | [Índice del Cap. 10](C10-Indice)
+← [Anterior: Modelos no causales y líneas de retardo](C10-4-Modelos-no-causales-y-lineas-de-retardo) | [Índice del Cap. 10](C10-Indice) | [Siguiente: Capítulo 11 →](C11-Indice)
 
 ## Formulario del Capítulo 10
 
@@ -234,4 +234,4 @@ $H = 1 + 0{,}3e^{-j0{,}01\omega}$. Mínimos de $0{,}7$ (−3,1 dB) en $f = \frac
 
 ---
 
-← [Anterior: Modelos no causales y líneas de retardo](C10-4-Modelos-no-causales-y-lineas-de-retardo) | [Índice del Cap. 10](C10-Indice)
+← [Anterior: Modelos no causales y líneas de retardo](C10-4-Modelos-no-causales-y-lineas-de-retardo) | [Índice del Cap. 10](C10-Indice) | [Siguiente: Capítulo 11 →](C11-Indice)

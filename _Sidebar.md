@@ -128,3 +128,17 @@
 - [5. Formulario y autoevaluación](C10-5-Formulario-y-autoevaluacion)
 
 </details>
+
+<details>
+<summary><b>Cap. 11 — Transformada de Laplace</b></summary>
+
+- [Índice del capítulo](C11-Indice)
+- [1. La transformada de Laplace](C11-1-Transformada-de-Laplace)
+- [2. Propiedades](C11-2-Propiedades-de-Laplace)
+- [3. Inversa y fracciones parciales](C11-3-Transformada-inversa-y-fracciones-parciales)
+- [4. Circuitos en el dominio s](C11-4-Analisis-de-circuitos-en-s)
+- [5. Respuesta general y estabilidad](C11-5-Respuesta-general-y-estabilidad)
+- [6. Combinaciones de sistemas](C11-6-Combinaciones-de-sistemas)
+- [7. Formulario y autoevaluación](C11-7-Formulario-y-autoevaluacion)
+
+</details>
